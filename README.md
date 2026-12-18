@@ -3,9 +3,9 @@
 
 👩‍💻 Olá! Eu sou a Juliana Oliveira.
 
-Desenvolvedora Front-end em formação 
+Desenvolvedora Front-end em formação.
 
-Sou estudante de desenvolvimento Front-end e estou construindo minha jornada na tecnologia, aprendendo na prática a transformar ideias em interfaces funcionais, acessíveis e visualmente agradáveis.
+Sou estudante de Ciencias da Computação e participo do Programa Trilhas onde estou aprendendo desenvolvimento Front-end e estou construindo minha jornada na tecnologia, aprendendo na prática a transformar ideias em interfaces funcionais, acessíveis e visualmente agradáveis.
 
 Atualmente, estou focada em desenvolver minhas habilidades em programação, explorar novas tecnologias e construir projetos que contribuam para minha evolução profissional.
 
